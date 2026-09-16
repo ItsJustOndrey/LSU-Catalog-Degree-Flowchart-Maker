@@ -1,0 +1,7 @@
+.git
+.sites-runtime
+__pycache__
+*.pyc
+.env
+data/*.tmp
+data/*.json
